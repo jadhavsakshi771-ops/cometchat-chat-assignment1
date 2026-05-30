@@ -1,0 +1,207 @@
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.loading-screen {
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+}
+
+.login-screen {
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  text-align: left;
+}
+
+.card h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.login-form label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.login-form input {
+  padding: 0.75rem 0.875rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-form input:focus {
+  outline: 2px solid #6366f1;
+  outline-offset: 1px;
+  border-color: #6366f1;
+}
+
+.login-form button,
+.secondary-button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form button {
+  margin-top: 0.5rem;
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.login-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.hint {
+  margin: 1.25rem 0 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+}
+
+.chat-screen {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  gap: 1rem;
+  text-align: left;
+}
+
+.chat-top-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.chat-top-bar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.chat-top-bar .subtitle {
+  margin: 0.25rem 0 0;
+}
+
+.chat-panel {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.chat-panel__header {
+  flex: 0 0 auto;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.chat-panel__messages {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CometChat needs a bounded-height parent; otherwise the list grows with content. */
+.chat-panel__messages > .cometchat {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-panel__messages .cometchat-message-list {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 100%;
+  max-height: 100%;
+  flex-shrink: 1;
+}
+
+.chat-panel__messages .cometchat-message-list__body {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.chat-panel__messages
+  .cometchat-message-list-loaded
+  > .cometchat-message-list__body
+  > .cometchat {
+  height: 100% !important;
+  max-height: 100% !important;
+}
+
+.chat-panel__messages
+  .cometchat-message-list-loaded
+  .cometchat-message-list__body
+  .cometchat-list__body {
+  height: 100% !important;
+  max-height: 100% !important;
+  overflow-y: auto;
+}
+
+.chat-panel__composer {
+  flex: 0 0 auto;
+  flex-shrink: 0;
+  border-top: 1px solid #e2e8f0;
+}
